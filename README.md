@@ -30,4 +30,4 @@ The system is engineered to bridge variable solar irradiance conditions with sta
 
 
 * **Test Bench & Equipment:** The fully assembled PCB prototype is integrated into a complete laboratory test setup, operating alongside a digital multimeter, DC power supply, oscilloscope, and load resistor.
-* **Hardware Realization:** Displays the physical deployment of the SEPIC converter circuit, coupled inductor, microcontroller control board, and power components working seamlessly together under real operating conditions.
+* **Hardware Realization:** Displays the physical assembly of the SEPIC converter circuit, coupled inductor, external microcontroller control board, and power stage components evaluated during laboratory testing.
